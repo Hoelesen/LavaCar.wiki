@@ -1,0 +1,7 @@
+No menu serviço, adicionar serviço é onde se é cadastrado o serviço do cliente comas informações anteriormente já coletadas, aqui se insere o veículo, a data de entrada e data prevista para sair o veículo, o status classificados com a fase do serviço, exemplo se um serviço acabou de dar entrada o mesmo está com o status aguardando lavagem, caso optar somente por limpeza o status deve ser iniciado com a opção aguardando limpeza. Os valores criados em tipo de serviço estão na opção itens para seleção e também é possível inserir um desconto ou acréscimo prévio caso o serviço tenha alguma observação que gere custo a empresa.
+
+![image](https://user-images.githubusercontent.com/36213134/201988454-a3065018-055f-4672-b7c7-120fd36d9c0c.png)
+
+***
+Seguindo em serviço, a opção todos os serviços é possível visualizar o serviço cadastrado nele temos quatro ícones ao lado esquerdo na coluna ações, o ícone com o símbolo de exclamação contém um relatório de alterações no pagamento e funcionários que fizeram o serviço, o ícone do lápis é a opção de editar as informações inseridas ao criar o serviço, o ícone com o símbolo do dinheiro é a opção que se acerta os valores de pagamentos já efetuados e pendentes do serviço, e o último ícone com o símbolo da lixeira é onde se é possível apagar o serviço já criado.
+![image](https://user-images.githubusercontent.com/36213134/201988610-7d1e36ef-a3b1-43ca-9a73-df258c6d47ed.png)
